@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyBite Advisor</title>
+    <style>
+
+        /* Background styling */
+        body {
+            background: linear-gradient(135deg, #b2f7ef, #effd5f);
+            font-family: Arial, sans-serif;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Main container with padding and border */
+        .container {
+            background-color: rgba(255, 255, 255, 0.8);
+            padding: 20px 40px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            z-index: 1; /* Ensure it stays above the watermark images */
+        }
+
+        /* Watermark images styling */
+        .watermark {
+            position: absolute;
+            opacity: 0.1;
+            z-index: 0;
+        }
+        .watermark1 {
+            top: 10%;
+            left: 5%;
+            width: 150px;
+        }
+        .watermark2 {
+            bottom: 10%;
+            right: 5%;
+            width: 180px;
+        }
+
+        /* Heading styling */
+        h1 {
+            font-size: 2em;
+            color: #005f73;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.2em;
+            color: #0a9396;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* List styling */
+        ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            text-align: left;
+            color: #333;
+        }
+
+        /* List items with icons */
+        li {
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            cursor: pointer; /* Make cursor pointer to show it’s clickable */
+        }
+
+        /* Icon styling */
+        .icon {
+            width: 40px;
+            height: 40px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Watermark Images -->
+    <img src="images/vegetablebasket.jpeg" alt="Watermark 1" class="watermark watermark1">
+    <img src="images/watermark2.png" alt="Watermark 2" class="watermark watermark2">
+
+    <div class="container">
+        <h1>Welcome to HEALTHYBITE ADVISOR</h1>
+        <h2>A healthy outside starts from the inside</h2>
+        
+        <!-- Bulleted list with icons and JavaScript functions -->
+        <ul>
+            <li onclick="openBotpressLink()">
+                <img src="images/diseasespecific.jpg" alt="Icon 1" class="icon"> Disease-Specific Diet Plans
+            </li>
+            <li onclick="openDoDontsLink()">
+                <img src="images/do'sanddont's.jpg" alt="Icon 2" class="icon"> Food Do’s and Don’ts
+            </li>
+            <li onclick="openCalculatedDietPlansLink()">
+                <img src="images/BMI.webp" alt="Icon 3" class="icon"> Calculated Diet Plans
+            </li>
+        </ul>
+    </div>
+
+    <script>
+        function openBotpressLink() {
+            window.open("https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2024/10/19/18/20241019180547-FI4Z34J2.json", "_blank");
+        }
+
+        function openDoDontsLink() {
+            window.open("https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2024/11/06/15/20241106152450-Y55JY1GH.json", "_blank");
+        }
+
+        function openCalculatedDietPlansLink() {
+            window.open("https://cdn.botpress.cloud/webchat/v2.2/shareable.html?configUrl=https://files.bpcontent.cloud/2024/11/06/17/20241106170847-P2KHBX56.json", "_blank");
+        }
+    </script>
+</body>
+</html>
